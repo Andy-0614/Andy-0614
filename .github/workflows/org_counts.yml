@@ -1,0 +1,38 @@
+# Every day, recount the public/total repos of each organisation listed in README.md and commit
+# the new numbers if they changed. It needs a read-only token saved as the ORG_STATS_TOKEN secret,
+# because the default token cannot see private repos of other organisations.
+# 每天重算 README.md 列出的各組織公開/全部 repo 數，數字有變就 commit。
+# 需要把唯讀 token 存成 ORG_STATS_TOKEN secret，因為預設 token 看不到其他組織的私有 repo。
+name: Update org repo counts
+
+on:
+  schedule:
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+
+# Pushing the README needs write access. 推送 README 需要寫入權限。
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Recount / 重新計算
+        env:
+          ORG_STATS_TOKEN: ${{ secrets.ORG_STATS_TOKEN }}
+        run: python3 scripts/update_org_counts.py
+
+      - name: Commit if changed / 有變才 commit
+        run: |
+          if git diff --quiet README.md; then
+            echo "No change. 沒有變動。"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "docs: update org repo counts"
+          git push
