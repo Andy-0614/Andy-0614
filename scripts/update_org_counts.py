@@ -4,8 +4,9 @@
 How it works / 運作方式:
 1. Find every line like "- [jingan-xxx](https://github.com/jingan-xxx) - text".
    找出每一行形如「- [jingan-xxx](https://github.com/jingan-xxx) - 說明」的組織。
-2. Ask the GitHub API for that organisation's repos and count public and total.
-   向 GitHub API 取得該組織的 repo，數出公開與全部。
+2. Ask the GitHub API for that organisation's repos and count public and total, without
+   the ".github" profile repo.
+   向 GitHub API 取得該組織的 repo，數出公開與全部，不含「.github」首頁 repo。
 3. Put " (public/total)" at the end of the line, replacing the old numbers.
    把「 (公開/全部)」放在行尾，取代舊的數字。
 
@@ -24,6 +25,9 @@ import urllib.request
 API = "https://api.github.com"
 README = "README.md"
 PAGE_SIZE = 100
+# The organisation profile repo is not a project, so it is not counted.
+# 組織首頁 repo 不是專案，不計入。
+PROFILE_REPO = ".github"
 # Group 1: the line without numbers. Group 2: the old " (a/b)" if it exists.
 # 第 1 組：不含數字的行。第 2 組：舊的「 (a/b)」，有的話。
 ORG_LINE = re.compile(r"^(- \[(jingan-[a-z0-9-]+)\]\(https://github\.com/[^)]+\) .*?)( \(\d+/\d+\))?$")
@@ -52,6 +56,8 @@ def count_repos(org: str, token: str) -> tuple[int, int]:
     while True:
         items = fetch_page(org, page, token)
         for item in items:
+            if item["name"] == PROFILE_REPO:
+                continue
             total += 1
             if not item["private"]:
                 public += 1
