@@ -22,28 +22,26 @@
 
 Numbers in brackets are public / total repos.
 
-- [jingan-normal](https://github.com/jingan-normal) — General projects and tools (1/15)
-- [jingan-develop](https://github.com/jingan-develop) — In development (0/1)
-- [jingan-unfinished](https://github.com/jingan-unfinished) — Unfinished and paused (0/6)
-- [jingan-try](https://github.com/jingan-try) — Experiments (0/1)
-- [jingan-study](https://github.com/jingan-study) — Study notes and practice (0/5)
-- [jingan-homework](https://github.com/jingan-homework) — School homework (1/4)
-- [jingan-gdg-ntust](https://github.com/jingan-gdg-ntust) — GDG on Campus NTUST (3/5)
-- [jingan-join](https://github.com/jingan-join) — Courses and events (5/6)
-- [jingan-service](https://github.com/jingan-service) — Services and site tools (1/4)
-- [jingan-data](https://github.com/jingan-data) — Dotfiles and data (0/2)
+- [andy0614-product](https://github.com/andy0614-product) — Good projects (5/5)
+- [andy0614-myself](https://github.com/andy0614-myself) — Ordinary projects (0/10)
+- [andy0614-drafts](https://github.com/andy0614-drafts) — Drafts and work in progress (0/6)
+- [andy0614-experiment](https://github.com/andy0614-experiment) — Study notes and experiments (0/7)
+- [andy0614-tutorial](https://github.com/andy0614-tutorial) — Tutorials and how-to notes (0/2)
+- [andy0614-dotfile](https://github.com/andy0614-dotfile) — Personal config files (0/3)
+- [andy0614-homework](https://github.com/andy0614-homework) — School homework (1/4)
+- [andy0614-join](https://github.com/andy0614-join) — Events and clubs I joined (GDG on Campus NTUST, courses, CTF) (8/11)
+- [andy0614-pr-forks](https://github.com/andy0614-pr-forks) — Forks made to contribute to other people's repos (2/2)
 
 ## 分類
 
 括號內的數字是公開 / 全部的 repo 數。
 
-- [jingan-normal](https://github.com/jingan-normal) — 一般專案與工具 (1/15)
-- [jingan-develop](https://github.com/jingan-develop) — 開發中 (0/1)
-- [jingan-unfinished](https://github.com/jingan-unfinished) — 未完成與暫停 (0/6)
-- [jingan-try](https://github.com/jingan-try) — 實驗與試做 (0/1)
-- [jingan-study](https://github.com/jingan-study) — 學習筆記與練習 (0/5)
-- [jingan-homework](https://github.com/jingan-homework) — 學校作業 (1/4)
-- [jingan-gdg-ntust](https://github.com/jingan-gdg-ntust) — GDG on Campus NTUST (3/5)
-- [jingan-join](https://github.com/jingan-join) — 課程與活動 (5/6)
-- [jingan-service](https://github.com/jingan-service) — 自架服務與網站工具 (1/4)
-- [jingan-data](https://github.com/jingan-data) — 設定檔與資料 (0/2)
+- [andy0614-product](https://github.com/andy0614-product) — 不錯的專案 (5/5)
+- [andy0614-myself](https://github.com/andy0614-myself) — 普通的專案 (0/10)
+- [andy0614-drafts](https://github.com/andy0614-drafts) — 草稿與未完成 (0/6)
+- [andy0614-experiment](https://github.com/andy0614-experiment) — 學習筆記與實驗 (0/7)
+- [andy0614-tutorial](https://github.com/andy0614-tutorial) — 教學與操作筆記 (0/2)
+- [andy0614-dotfile](https://github.com/andy0614-dotfile) — 個人的設定檔 (0/3)
+- [andy0614-homework](https://github.com/andy0614-homework) — 作業 (1/4)
+- [andy0614-join](https://github.com/andy0614-join) — 參加的活動與社團（GDG on Campus NTUST、課程、CTF） (8/11)
+- [andy0614-pr-forks](https://github.com/andy0614-pr-forks) — 改別人 repo 時在自己帳號產生的 fork (2/2)

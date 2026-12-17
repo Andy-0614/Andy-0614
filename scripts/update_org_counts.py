@@ -2,8 +2,8 @@
 重寫 README.md 裡每個組織後面的（公開/全部）repo 數。
 
 How it works / 運作方式:
-1. Find every line like "- [jingan-xxx](https://github.com/jingan-xxx) - text".
-   找出每一行形如「- [jingan-xxx](https://github.com/jingan-xxx) - 說明」的組織。
+1. Find every line like "- [andy0614-xxx](https://github.com/andy0614-xxx) - text".
+   找出每一行形如「- [andy0614-xxx](https://github.com/andy0614-xxx) - 說明」的組織。
 2. Ask the GitHub API for that organisation's repos and count public and total, without
    the ".github" profile repo.
    向 GitHub API 取得該組織的 repo，數出公開與全部，不含「.github」首頁 repo。
@@ -30,7 +30,7 @@ PAGE_SIZE = 100
 PROFILE_REPO = ".github"
 # Group 1: the line without numbers. Group 2: the old " (a/b)" if it exists.
 # 第 1 組：不含數字的行。第 2 組：舊的「 (a/b)」，有的話。
-ORG_LINE = re.compile(r"^(- \[(jingan-[a-z0-9-]+)\]\(https://github\.com/[^)]+\) .*?)( \(\d+/\d+\))?$")
+ORG_LINE = re.compile(r"^(- \[(andy0614-[a-z0-9-]+)\]\(https://github\.com/[^)]+\) .*?)( \(\d+/\d+\))?$")
 
 
 def fetch_page(org: str, page: int, token: str) -> list[dict]:
