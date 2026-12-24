@@ -28,7 +28,7 @@ Numbers in brackets are public / total repos.
 - [andy0614-experiment](https://github.com/andy0614-experiment) — Study notes and experiments (0/7)
 - [andy0614-tutorial](https://github.com/andy0614-tutorial) — Tutorials and how-to notes (0/2)
 - [andy0614-dotfile](https://github.com/andy0614-dotfile) — Personal config files (0/3)
-- [andy0614-homework](https://github.com/andy0614-homework) — School homework (1/4)
+- [andy0614-homework](https://github.com/andy0614-homework) — School homework (2/5)
 - [andy0614-join](https://github.com/andy0614-join) — Events and clubs I joined (GDG on Campus NTUST, courses, CTF) (8/11)
 - [andy0614-pr-forks](https://github.com/andy0614-pr-forks) — Forks made to contribute to other people's repos (3/3)
 
@@ -42,6 +42,6 @@ Numbers in brackets are public / total repos.
 - [andy0614-experiment](https://github.com/andy0614-experiment) — 學習筆記與實驗 (0/7)
 - [andy0614-tutorial](https://github.com/andy0614-tutorial) — 教學與操作筆記 (0/2)
 - [andy0614-dotfile](https://github.com/andy0614-dotfile) — 個人的設定檔 (0/3)
-- [andy0614-homework](https://github.com/andy0614-homework) — 作業 (1/4)
+- [andy0614-homework](https://github.com/andy0614-homework) — 作業 (2/5)
 - [andy0614-join](https://github.com/andy0614-join) — 參加的活動與社團（GDG on Campus NTUST、課程、CTF） (8/11)
 - [andy0614-pr-forks](https://github.com/andy0614-pr-forks) — 改別人 repo 時在自己帳號產生的 fork (3/3)
