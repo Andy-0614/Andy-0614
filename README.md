@@ -22,7 +22,7 @@
 
 Numbers in brackets are public / total repos.
 
-- [andy0614-product](https://github.com/andy0614-product) — Good projects (5/5)
+- [andy0614-product](https://github.com/andy0614-product) — Good projects (5/8)
 - [andy0614-myself](https://github.com/andy0614-myself) — Ordinary projects (0/10)
 - [andy0614-drafts](https://github.com/andy0614-drafts) — Drafts and work in progress (0/6)
 - [andy0614-experiment](https://github.com/andy0614-experiment) — Study notes and experiments (0/7)
@@ -36,7 +36,7 @@ Numbers in brackets are public / total repos.
 
 括號內的數字是公開 / 全部的 repo 數。
 
-- [andy0614-product](https://github.com/andy0614-product) — 不錯的專案 (5/5)
+- [andy0614-product](https://github.com/andy0614-product) — 不錯的專案 (5/8)
 - [andy0614-myself](https://github.com/andy0614-myself) — 普通的專案 (0/10)
 - [andy0614-drafts](https://github.com/andy0614-drafts) — 草稿與未完成 (0/6)
 - [andy0614-experiment](https://github.com/andy0614-experiment) — 學習筆記與實驗 (0/7)
